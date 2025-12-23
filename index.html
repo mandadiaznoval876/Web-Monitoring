@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>Smart Plant Monitoring</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header class="header">
+    <div class="header-content">
+      <div class="title">
+        <h1>🌱 Smart Plant Monitoring</h1>
+        <p>Dashboard Monitoring Tanaman Berbasis Web</p>
+      </div>
+
+      <!-- PLANT SELECTOR -->
+      <div class="plant-selector">
+        <label for="plantSelect">Jenis Tanaman</label>
+        <select id="plantSelect" onchange="updatePlant()">
+          <option value="stroberi">🍓 Stroberi</option>
+          <option value="bawang">🧅 Bawang Merah</option>
+        </select>
+      </div>
+    </div>
+  </header>
+
+  <!-- MONITORING SECTION -->
+  <section class="section">
+    <h2 class="section-title">📊 Monitoring Realtime</h2>
+
+    <div class="dashboard">
+      <div class="card monitor">
+        <h3>💧 Kelembapan Tanah</h3>
+        <div class="value" id="soilValue">--%</div>
+        <div class="status" id="soilStatus">--</div>
+      </div>
+
+      <div class="card monitor">
+        <h3>☀️ Intensitas Cahaya</h3>
+        <div class="value" id="lightValue">--</div>
+        <div class="status" id="lightStatus">--</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PLANT REQUIREMENT SECTION -->
+  <section class="section soft">
+    <h2 class="section-title">🌿 Kebutuhan Ideal Tanaman</h2>
+
+    <div class="dashboard">
+      <div class="card requirement">
+        <h3 id="plantName">Tanaman: Stroberi</h3>
+
+        <div class="req-item">
+          <span>💧 Kelembapan Tanah</span>
+          <strong id="soilNeed">--</strong>
+        </div>
+
+        <div class="req-item">
+          <span>☀️ Intensitas Cahaya</span>
+          <strong id="lightNeed">--</strong>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2025 | Project IoT – Teknik Informatika</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
